@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Relais visuels</title>
+</head>
+<body style="font-family:sans-serif;background:#151515;color:#fafaf7;padding:30px">
+<p id="m">Transfert des visuels…</p>
+<script>
+// Page outil : envoie les visuels du Pack à l'onglet qui l'a ouverte (publication Facebook).
+(async function () {
+  var jeu = new URLSearchParams(location.search).get('jeu') || 'carrousel';
+  var noms = jeu === 'story' ? ['story'] : ['slide1', 'slide2', 'slide3', 'slide4'];
+  var files = [];
+  for (var i = 0; i < noms.length; i++) {
+    var r = await fetch(noms[i] + '.jpg', { cache: 'no-store' });
+    var b = await r.blob();
+    files.push(new File([b], 'pack-devis-btp-' + noms[i] + '.jpg', { type: 'image/jpeg' }));
+  }
+  if (window.opener) {
+    window.opener.postMessage({ type: 'rk-visuels', jeu: jeu, files: files }, '*');
+    document.getElementById('m').textContent = 'Visuels envoyés (' + files.length + '). Cette fenêtre peut être fermée.';
+    setTimeout(function () { window.close(); }, 1500);
+  } else {
+    document.getElementById('m').textContent = 'Aucune fenêtre d\'origine.';
+  }
+})();
+</script>
+</body>
+</html>
