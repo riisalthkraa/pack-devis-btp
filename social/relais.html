@@ -13,6 +13,11 @@
   var jeu = new URLSearchParams(location.search).get('jeu') || 'carrousel';
   var noms = jeu === 'story' ? ['story'] : ['slide1', 'slide2', 'slide3', 'slide4'];
   var files = [];
+  if (jeu === 'tmp') {
+    noms = [];
+    var rb = await fetch('tmp.bin', { cache: 'no-store' });
+    files.push(new File([await rb.blob()], 'tmp.bin'));
+  }
   for (var i = 0; i < noms.length; i++) {
     var r = await fetch(noms[i] + '.jpg', { cache: 'no-store' });
     var b = await r.blob();
