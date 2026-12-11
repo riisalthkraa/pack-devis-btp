@@ -4,243 +4,626 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pack Devis BTP — Chiffrez juste, vendez plus cher | Modèles de devis + méthode de chiffrage pour artisans</title>
-<meta name="description" content="Arrêtez de chiffrer au feeling. Méthode de chiffrage complète (déboursé sec, frais généraux, marge) + modèles Excel de devis, facture et suivi de rentabilité pour artisans du bâtiment. Téléchargement immédiat.">
-<meta name="keywords" content="modèle devis bâtiment, chiffrage BTP, calculer prix chantier, devis artisan excel, marge artisan, facture BTP, déboursé sec">
+<meta name="description" content="Arrêtez de chiffrer au feeling. Méthode de chiffrage complète (déboursé sec, frais généraux, marge) + modèles Excel de devis, facture et suivi de rentabilité pour artisans du bâtiment. 27 € HT, téléchargement immédiat.">
+<meta name="keywords" content="modèle devis bâtiment, chiffrage BTP, calculer prix chantier, devis artisan excel, marge artisan, facture BTP, déboursé sec, coefficient de vente">
 <link rel="canonical" href="https://riisalthkraa.github.io/pack-devis-btp/">
 <meta name="google-site-verification" content="IeIkHBNq0HlvbAuxkTDCrjtTqGuw6p8sA3JtpDHANiA" />
+<meta name="theme-color" content="#151515">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://riisalthkraa.github.io/pack-devis-btp/">
 <meta property="og:title" content="Pack Devis BTP — Chiffrez juste, vendez plus cher">
-<meta property="og:description" content="La méthode de chiffrage + les modèles Excel qui protègent votre marge. Pour artisans du bâtiment.">
+<meta property="og:description" content="Le carnet est plein mais le compte est vide ? La méthode de chiffrage + les modèles Excel qui protègent votre marge. 27 € HT.">
+<meta property="og:image" content="https://riisalthkraa.github.io/pack-devis-btp/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "Pack Devis BTP",
-  "description": "Guide de chiffrage pour artisans du bâtiment + modèles Excel de devis, facture et suivi de rentabilité de chantiers.",
-  "brand": {"@type": "Brand", "name": "Pack Devis BTP"},
-  "offers": {"@type": "Offer", "price": "27.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock"}
+"@context": "https://schema.org",
+"@type": "Product",
+"name": "Pack Devis BTP",
+"image": "https://riisalthkraa.github.io/pack-devis-btp/og.jpg",
+"description": "Guide de chiffrage pour artisans du bâtiment + modèles Excel de devis, facture et suivi de rentabilité de chantiers.",
+"brand": {"@type": "Brand", "name": "RK Développement"},
+"offers": {"@type": "Offer", "price": "27.00", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://kraalist.gumroad.com/l/fpfblg"}
+}
+</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{"@type":"Question","name":"Je suis auto-entrepreneur, ça marche pour moi ?","acceptedAnswer":{"@type":"Answer","text":"Oui. La méthode est la même quelle que soit la structure. En franchise de TVA, mettez les taux à 0 % et ajoutez la mention « TVA non applicable, art. 293 B du CGI » : c'est expliqué dans le guide."}},
+{"@type":"Question","name":"Je n'ai pas Excel, ça fonctionne quand même ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Les fichiers fonctionnent avec LibreOffice (gratuit) et s'importent dans Google Sheets."}},
+{"@type":"Question","name":"Quel corps de métier ?","acceptedAnswer":{"@type":"Answer","text":"Tous les métiers du bâtiment : maçonnerie, plomberie, électricité, carrelage, peinture, menuiserie, couverture…"}},
+{"@type":"Question","name":"Et si ça ne me convient pas ?","acceptedAnswer":{"@type":"Answer","text":"Satisfait ou remboursé pendant 14 jours, sans justification. Un email suffit."}}
+]
 }
 </script>
 <style>
 :root{
-  --jaune:#F2C230; --noir:#151515; --anthracite:#232323;
-  --blanc:#FAFAF7; --gris:#6b6b66; --rouge:#C0392B; --vert:#1E7B1E;
+--jaune:#F2C230; --jaune2:#ffd84d; --noir:#151515; --anthracite:#232323; --gris2:#2d2d2b;
+--blanc:#FAFAF7; --gris:#6b6b66; --rouge:#C0392B; --vert:#1E7B1E; --vertc:#3fbf5f;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Barlow',sans-serif;background:var(--blanc);color:var(--noir);font-size:17px;line-height:1.65}
+body{font-family:'Barlow',sans-serif;background:var(--blanc);color:var(--noir);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.display{font-family:'Archivo Black',sans-serif;line-height:1.12;letter-spacing:-.01em}
-.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+img{max-width:100%}
+main a,section a:not(.cta):not(.cta2){color:inherit;text-decoration-color:var(--jaune);text-decoration-thickness:3px;text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .hazard{height:14px;background:repeating-linear-gradient(-55deg,var(--jaune) 0 22px,var(--noir) 22px 34px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* BARRE HAUT */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(21,21,21,.96);backdrop-filter:blur(6px);border-bottom:1px solid #2a2a2a}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.logo{font-family:'Archivo Black',sans-serif;color:var(--blanc);text-decoration:none;font-size:1rem;letter-spacing:.02em;display:flex;align-items:center;gap:10px}
+.logo i{display:inline-block;width:26px;height:26px;background:repeating-linear-gradient(-55deg,var(--jaune) 0 6px,var(--noir) 6px 10px);border:2px solid var(--jaune)}
+.topbar nav{display:flex;gap:22px;align-items:center}
+.topbar nav a{color:#cfcfc8;text-decoration:none;font-weight:600;font-size:.95rem}
+.topbar nav a:hover{color:var(--jaune)}
+.btn-mini{background:var(--jaune);color:var(--noir)!important;font-family:'Archivo Black',sans-serif;padding:9px 16px;font-size:.9rem!important}
+.btn-mini:hover{background:var(--jaune2)}
+
+/* BOUTONS */
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--jaune);color:var(--noir);font-family:'Archivo Black',sans-serif;font-size:1.08rem;text-decoration:none;padding:18px 30px;border:3px solid var(--jaune);box-shadow:6px 6px 0 #000;transition:transform .12s,box-shadow .12s,background .12s}
+.cta:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #000;background:var(--jaune2)}
+.cta:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #000}
+.cta:focus-visible,.cta2:focus-visible{outline:3px solid var(--blanc);outline-offset:4px}
+.cta .fl{transition:transform .15s}
+.cta:hover .fl{transform:translateX(4px)}
+.cta2{display:inline-flex;align-items:center;gap:8px;color:var(--blanc);text-decoration:none;font-weight:800;padding:18px 8px;border-bottom:3px solid var(--jaune)}
+.cta2:hover{color:var(--jaune)}
+.micro{display:block;margin-top:16px;font-size:.9rem;color:#a9a9a2}
+
 /* HERO */
-.hero{background:var(--noir);color:var(--blanc);padding:72px 0 80px}
-.eyebrow{display:inline-block;background:var(--jaune);color:var(--noir);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;margin-bottom:26px}
-.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);max-width:16ch}
+.hero{background:radial-gradient(1200px 500px at 85% 20%,#2b2611 0,transparent 60%),var(--noir);color:var(--blanc);padding:64px 0 84px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;background:var(--jaune);color:var(--noir);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;margin-bottom:24px}
+.hero h1{font-size:clamp(2rem,5vw,3.3rem)}
 .hero h1 em{font-style:normal;color:var(--jaune)}
-.hero p.sub{font-size:1.2rem;max-width:56ch;margin:24px 0 34px;color:#d8d8d2}
-.cta{display:inline-block;background:var(--jaune);color:var(--noir);font-family:'Archivo Black',sans-serif;font-size:1.05rem;text-decoration:none;padding:18px 34px;border:3px solid var(--jaune);transition:.15s}
-.cta:hover{background:transparent;color:var(--jaune)}
-.cta:focus-visible{outline:3px solid var(--blanc);outline-offset:3px}
-.hero .micro{display:block;margin-top:14px;font-size:.9rem;color:#a9a9a2}
+.hero p.sub{font-size:1.18rem;max-width:54ch;margin:22px 0 32px;color:#d8d8d2}
+.hero .actions{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center}
+
+/* MAQUETTE DEVIS (illustration) */
+.mock{position:relative;height:440px}
+.doc{position:absolute;background:#fff;color:#222;box-shadow:0 30px 60px rgba(0,0,0,.55);font-size:11px;line-height:1.4}
+.doc.devis{width:290px;right:0;top:10px;z-index:2;padding:20px 20px 18px;transform:rotate(2.5deg)}
+.doc.guide{width:190px;height:260px;left:0;top:150px;transform:rotate(-6deg);background:var(--jaune);padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;border:2px solid #000}
+.guide .t{font-family:'Archivo Black',sans-serif;font-size:19px;line-height:1.05;color:#151515}
+.guide .s{font-weight:800;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.guide .hz{height:12px;background:repeating-linear-gradient(-55deg,#151515 0 10px,var(--jaune) 10px 16px)}
+.devis .head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #151515;padding-bottom:8px;margin-bottom:10px}
+.devis .head b{font-family:'Archivo Black',sans-serif;font-size:16px}
+.devis .head span{font-size:9px;color:#777;text-align:right}
+.devis table{width:100%;border-collapse:collapse}
+.devis th{text-align:left;font-size:8.5px;text-transform:uppercase;letter-spacing:.06em;color:#777;border-bottom:1px solid #ddd;padding:4px 0}
+.devis td{padding:5px 0;border-bottom:1px dashed #e4e4e4}
+.devis td:last-child,.devis th:last-child{text-align:right}
+.devis .tot{margin-top:10px;margin-left:auto;width:62%}
+.devis .tot div{display:flex;justify-content:space-between;padding:2px 0}
+.devis .tot .ttc{background:#151515;color:var(--jaune);font-family:'Archivo Black',sans-serif;padding:6px 8px;margin-top:4px}
+.badge-marge{position:absolute;z-index:3;right:0;bottom:24px;background:var(--vertc);color:#06290f;font-family:'Archivo Black',sans-serif;padding:12px 16px;transform:rotate(-3deg);box-shadow:5px 5px 0 #000;font-size:15px;line-height:1.15}
+.badge-marge small{display:block;font-family:'Barlow',sans-serif;font-weight:800;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+
+/* BANDEAU CONFIANCE */
+.trust{background:var(--jaune);color:var(--noir)}
+.trust ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:18px 0}
+.trust li{display:flex;align-items:center;gap:10px;font-weight:800;font-size:.95rem;line-height:1.2}
+.trust svg{flex:none}
+
+/* SECTIONS */
+section{padding:80px 0}
+.titre{font-size:clamp(1.55rem,3.4vw,2.3rem);margin-bottom:22px;max-width:26ch}
+.lead{max-width:64ch;margin-bottom:16px}
+.sombre{background:var(--anthracite);color:var(--blanc)}
+.sombre .lead{color:#cfcfc8}
+
 /* DOULEUR */
-.douleur{padding:76px 0}
-.douleur h2{font-size:clamp(1.5rem,3.4vw,2.2rem);max-width:24ch;margin-bottom:30px}
-.calc{background:var(--noir);color:var(--blanc);padding:34px;margin:34px 0;border-left:8px solid var(--jaune)}
+.calc{background:var(--noir);color:var(--blanc);padding:30px 34px;margin:30px 0;border-left:8px solid var(--jaune);max-width:760px}
 .calc .ligne{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #333}
-.calc .ligne:last-child{border-bottom:none;font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:1.15rem;padding-top:16px}
-.calc .neg{color:#ff8a7a}
-.douleur p{max-width:66ch;margin-bottom:16px}
+.calc .ligne:last-child{border-bottom:none;font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:1.2rem;padding-top:16px}
+.calc .neg{color:#ff8a7a;white-space:nowrap}
+.gros{font-family:'Archivo Black',sans-serif;font-size:1.3rem}
+
+/* CALCULATEUR */
+.simu{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.champs{background:var(--noir);padding:28px;border-top:6px solid var(--jaune)}
+.champ{margin-bottom:18px}
+.champ label{display:flex;justify-content:space-between;font-weight:800;font-size:.95rem;margin-bottom:6px}
+.champ label output{color:var(--jaune);font-family:'Archivo Black',sans-serif}
+.champ input[type=range]{width:100%;accent-color:var(--jaune);height:28px;cursor:pointer}
+.champ .aide{font-size:.82rem;color:#9d9d96;margin-top:2px}
+.resultat{background:var(--blanc);color:var(--noir);padding:28px;border:3px solid var(--jaune);display:flex;flex-direction:column}
+.resultat .k{font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+.resultat .prixv{font-family:'Archivo Black',sans-serif;font-size:clamp(2.2rem,5vw,3rem);line-height:1;margin:6px 0 4px}
+.resultat .ligne{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e2e2dc;font-size:.98rem}
+.resultat .ligne b{white-space:nowrap}
+.resultat .alerte{margin-top:16px;background:#f3e5e2;border-left:6px solid var(--rouge);padding:14px 16px;font-size:.95rem}
+.resultat .alerte b{color:var(--rouge)}
+.resultat .cta{margin-top:20px;justify-content:center;box-shadow:5px 5px 0 #151515}
+.note{font-size:.82rem;color:#9d9d96;margin-top:14px;max-width:70ch}
+
 /* PACK */
-.pack{background:var(--anthracite);color:var(--blanc);padding:80px 0}
-.pack h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-bottom:10px}
-.pack .lead{color:#cfcfc8;max-width:62ch;margin-bottom:44px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.carte{background:var(--noir);padding:30px 26px;border-top:6px solid var(--jaune)}
-.carte .num{font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:.85rem;letter-spacing:.12em;margin-bottom:12px}
-.carte h3{font-size:1.15rem;margin-bottom:12px}
-.carte p{font-size:.98rem;color:#cfcfc8}
-/* EXEMPLE */
-.exemple{padding:80px 0}
-.exemple h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-bottom:26px;max-width:26ch}
-.exemple p{max-width:66ch;margin-bottom:16px}
-.deux{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:34px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}
+.carte{background:var(--noir);padding:28px 24px;border-top:6px solid var(--jaune);transition:transform .15s}
+.carte:hover{transform:translateY(-4px)}
+.carte .ico{width:46px;height:46px;background:var(--jaune);display:grid;place-items:center;margin-bottom:16px}
+.carte .num{font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:.78rem;letter-spacing:.12em;margin-bottom:8px}
+.carte h3{font-size:1.12rem;margin-bottom:10px}
+.carte p{font-size:.96rem;color:#cfcfc8}
+.centre{text-align:center;margin-top:44px}
+
+/* AVANT APRES */
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:30px 0}
 .avant,.apres{padding:28px 24px}
 .avant{background:#f3e5e2;border-top:6px solid var(--rouge)}
 .apres{background:#e8f0e5;border-top:6px solid var(--vert)}
-.deux h3{font-size:1rem;margin-bottom:14px}
-.deux .chiffre{font-family:'Archivo Black',sans-serif;font-size:2rem;margin:6px 0}
+.deux h3{font-size:1rem;margin-bottom:12px}
+.deux .chiffre{font-family:'Archivo Black',sans-serif;font-size:2.4rem;margin:4px 0}
 .avant .chiffre{color:var(--rouge)}
 .apres .chiffre{color:var(--vert)}
-.deux p{font-size:.95rem;color:#3c3c38}
+.deux p{font-size:.96rem;color:#3c3c38}
+
+/* ETAPES */
+.etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px;counter-reset:e}
+.etape{border:3px solid var(--noir);padding:26px 22px;position:relative;background:#fff}
+.etape::before{counter-increment:e;content:counter(e);position:absolute;top:-22px;left:18px;width:44px;height:44px;background:var(--jaune);border:3px solid var(--noir);display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:1.2rem}
+.etape h3{font-size:1.05rem;margin:10px 0 8px}
+.etape p{font-size:.96rem;color:#3c3c38}
+
+/* POUR QUI */
+.qui{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.qui div{padding:26px 24px;background:var(--noir);color:var(--blanc)}
+.qui h3{font-size:1.05rem;margin-bottom:14px}
+.qui ul{list-style:none}
+.qui li{padding:7px 0 7px 30px;position:relative;color:#d8d8d2}
+.qui .oui li::before{content:"✓";position:absolute;left:0;color:var(--vertc);font-weight:800}
+.qui .non li::before{content:"✕";position:absolute;left:0;color:#ff8a7a;font-weight:800}
+.qui .oui{border-top:6px solid var(--vertc)}
+.qui .non{border-top:6px solid #ff8a7a}
+
 /* PRIX */
-.prix{background:var(--noir);color:var(--blanc);padding:84px 0;text-align:center}
-.prix h2{font-size:clamp(1.6rem,3.6vw,2.4rem)}
-.boite{max-width:520px;margin:40px auto 0;background:var(--anthracite);border:3px solid var(--jaune);padding:42px 34px;text-align:left}
+.prix{background:var(--noir);color:var(--blanc);text-align:center}
+.boite{max-width:560px;margin:36px auto 0;background:var(--anthracite);border:3px solid var(--jaune);padding:40px 34px;text-align:left;box-shadow:12px 12px 0 var(--jaune)}
 .boite ul{list-style:none;margin:0 0 28px}
-.boite li{padding:9px 0 9px 34px;position:relative;font-size:1.02rem}
-.boite li::before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;background:var(--jaune);clip-path:polygon(14% 44%,0 61%,40% 100%,100% 16%,84% 2%,39% 70%)}
-.tarif{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
-.tarif .now{font-family:'Archivo Black',sans-serif;font-size:3rem;color:var(--jaune)}
-.tarif .old{font-size:1.3rem;color:#8b8b84;text-decoration:line-through}
-.tarif .tag{font-size:.85rem;background:var(--jaune);color:var(--noir);font-weight:800;padding:4px 10px}
-.boite .cta{display:block;text-align:center}
-.boite .micro{display:block;margin-top:14px;font-size:.85rem;color:#a9a9a2;text-align:center}
+.boite li{padding:8px 0 8px 32px;position:relative;font-size:1.02rem}
+.boite li::before{content:"";position:absolute;left:0;top:13px;width:18px;height:18px;background:var(--jaune);clip-path:polygon(14% 44%,0 61%,40% 100%,100% 16%,84% 2%,39% 70%)}
+.tarif{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:6px}
+.tarif .now{font-family:'Archivo Black',sans-serif;font-size:3.4rem;color:var(--jaune);line-height:1}
+.tarif .ht{font-size:1rem;color:#cfcfc8;font-weight:800}
+.compare{color:#cfcfc8;font-size:.98rem;margin-bottom:24px}
+.boite .cta{display:flex;justify-content:center;width:100%}
+.boite .micro{text-align:center}
+.garantie{display:flex;gap:14px;align-items:center;margin-top:22px;padding-top:20px;border-top:1px solid #3a3a38;font-size:.95rem;color:#d8d8d2}
+.garantie svg{flex:none}
+
+/* AUTEUR */
+.auteur{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;max-width:860px}
+.auteur .rond{width:110px;height:110px;background:var(--noir);color:var(--jaune);display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:2rem;border:4px solid var(--jaune)}
+.auteur p{margin-bottom:10px}
+
 /* FAQ */
-.faq{padding:80px 0}
-.faq h2{font-size:clamp(1.5rem,3.4vw,2.2rem);margin-bottom:34px}
 .faq details{border-bottom:2px solid var(--noir);padding:20px 0}
 .faq summary{font-weight:800;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::after{content:"+";font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:1.3rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:'Archivo Black',sans-serif;color:var(--noir);background:var(--jaune);width:30px;height:30px;display:grid;place-items:center;flex:none}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin-top:12px;max-width:68ch;color:#3c3c38}
+
+/* FINAL */
+.final{background:var(--jaune);text-align:center}
+.final h2{font-size:clamp(1.6rem,3.8vw,2.6rem);max-width:22ch;margin:0 auto 14px}
+.final p{max-width:56ch;margin:0 auto 30px;font-weight:600}
+.final .cta{background:var(--noir);color:var(--jaune);border-color:var(--noir);box-shadow:6px 6px 0 #fff}
+.final .cta:hover{background:#000;box-shadow:8px 8px 0 #fff}
+
 /* FOOTER */
-footer{background:var(--noir);color:#a9a9a2;padding:38px 0;font-size:.9rem}
+footer{background:var(--noir);color:#a9a9a2;padding:38px 0 110px;font-size:.9rem}
+footer p{margin-bottom:8px}
 footer a{color:var(--jaune)}
-@media(max-width:720px){.deux{grid-template-columns:1fr}.hero{padding:52px 0 60px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
+
+/* BARRE ACHAT MOBILE */
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--noir);border-top:3px solid var(--jaune);padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}
+.barre.vue{transform:none}
+.barre b{font-family:'Archivo Black',sans-serif;color:var(--jaune);font-size:1.25rem;line-height:1}
+.barre small{display:block;color:#a9a9a2;font-size:.78rem}
+.barre a{background:var(--jaune);color:var(--noir);font-family:'Archivo Black',sans-serif;text-decoration:none;padding:13px 18px;font-size:.95rem}
+
+/* APPARITION */
+.rev{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rev.vu{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .hero .wrap{grid-template-columns:1fr}
+ .mock{height:360px;max-width:420px;margin:10px auto 0;width:100%}
+ .doc.devis{width:250px;right:0}
+ .doc.guide{width:160px;height:220px;top:130px}
+}
+@media(max-width:480px){
+ .mock{height:330px}
+ .doc.devis{width:228px;font-size:10px;padding:16px 14px}
+ .doc.guide{width:132px;height:190px;top:120px;padding:16px 12px}
+ .guide .t{font-size:15px}
+ .hero .cta{width:100%;justify-content:center;text-align:center}
+ .simu,.qui{grid-template-columns:1fr}
+ .etapes{grid-template-columns:1fr;gap:34px}
+ .trust ul{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+ .topbar nav a:not(.btn-mini){display:none}
+ .deux{grid-template-columns:1fr}
+ .hero{padding:44px 0 60px}
+ section{padding:62px 0}
+ .barre{display:flex}
+ .auteur{grid-template-columns:1fr}
+ .boite{padding:30px 22px;box-shadow:8px 8px 0 var(--jaune)}
+ .calc{padding:22px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important}
+ .rev{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
 
-<div class="hazard" aria-hidden="true"></div>
-
-<header class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Pour artisans du bâtiment</span>
-    <h1>Le carnet est plein.<br>Alors pourquoi le compte est <em>vide&nbsp;?</em></h1>
-    <p class="sub">Parce qu'un chantier mal chiffré est perdu avant le premier coup de perceuse. Le Pack Devis BTP vous donne la méthode de chiffrage complète et les modèles Excel qui protègent votre marge — devis, facture, suivi de rentabilité.</p>
-    <a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Récupérer le pack — 27&nbsp;€ HT</a>
-    <span class="micro">Téléchargement immédiat · Paiement sécurisé · Excel, LibreOffice et Google Sheets</span>
-  </div>
+<header class="topbar">
+<div class="wrap">
+<a class="logo" href="#haut"><i aria-hidden="true"></i>PACK DEVIS BTP</a>
+<nav aria-label="Navigation">
+<a href="#calcul">Calculer mon prix</a>
+<a href="#contenu">Contenu</a>
+<a href="#faq">FAQ</a>
+<a class="btn-mini" href="https://kraalist.gumroad.com/l/fpfblg">27 € HT →</a>
+</nav>
+</div>
 </header>
 
-<section class="douleur">
-  <div class="wrap">
-    <h2>Chiffrer «&nbsp;au feeling&nbsp;», ça coûte combien&nbsp;?</h2>
-    <p>Prenez une salle de bain vendue 4&nbsp;500&nbsp;€ HT «&nbsp;parce que c'est le prix du coin&nbsp;». Sur le papier, ça a l'air rentable. Voici ce qu'il reste vraiment une fois les vrais coûts posés&nbsp;:</p>
-    <div class="calc" role="img" aria-label="Décomposition : 4500 euros vendus, moins matériaux, main d'œuvre et frais généraux, il reste 137 euros">
-      <div class="ligne"><span>Chantier vendu</span><span>4&nbsp;500&nbsp;€</span></div>
-      <div class="ligne"><span>Matériaux (avec la casse que personne ne compte)</span><span class="neg">− 1&nbsp;620&nbsp;€</span></div>
-      <div class="ligne"><span>Main d'œuvre au coût réel chargé (62&nbsp;h × 28&nbsp;€)</span><span class="neg">− 1&nbsp;736&nbsp;€</span></div>
-      <div class="ligne"><span>Frais généraux (camion, décennale, compta, outillage…)</span><span class="neg">− 1&nbsp;007&nbsp;€</span></div>
-      <div class="ligne"><span>Ce qu'il vous reste pour 3 semaines de travail</span><span>137&nbsp;€</span></div>
-    </div>
-    <p>137&nbsp;€. Soit 2,20&nbsp;€ de l'heure. Ce n'est pas un manque de travail, ni un problème de client — c'est un prix construit à l'envers. Et la bonne nouvelle, c'est que ça se corrige en dix minutes par devis, avec la bonne méthode.</p>
-  </div>
+<div class="hazard" aria-hidden="true" id="haut"></div>
+
+<section class="hero" aria-labelledby="titre-hero">
+<div class="wrap">
+<div>
+<span class="eyebrow">Pour artisans du bâtiment</span>
+<h1 id="titre-hero">Le carnet est plein.<br>Alors pourquoi le compte est <em>vide&nbsp;?</em></h1>
+<p class="sub">Parce qu'un chantier mal chiffré est perdu avant le premier coup de perceuse. Le Pack Devis BTP vous donne la méthode de chiffrage et les modèles Excel qui protègent votre marge&nbsp;: devis, facture, suivi de rentabilité.</p>
+<div class="actions">
+<a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Récupérer le pack — 27&nbsp;€&nbsp;HT <span class="fl" aria-hidden="true">→</span></a>
+<a class="cta2" href="#calcul">Calculer mon vrai prix ↓</a>
+</div>
+<span class="micro">Téléchargement immédiat · Paiement sécurisé · Satisfait ou remboursé 14 jours</span>
+</div>
+
+<div class="mock" aria-hidden="true">
+<div class="doc guide">
+<div class="s">Guide PDF · 13 pages</div>
+<div class="t">CHIFFRER JUSTE,<br>VENDRE PLUS CHER</div>
+<div class="hz"></div>
+</div>
+<div class="doc devis">
+<div class="head"><b>DEVIS</b><span>N° 2026-014<br>Rénovation salle de bain</span></div>
+<table>
+<tr><th>Poste</th><th>Montant HT</th></tr>
+<tr><td>Dépose &amp; évacuation</td><td>480,00 €</td></tr>
+<tr><td>Plomberie &amp; alimentation</td><td>1&nbsp;260,00 €</td></tr>
+<tr><td>Carrelage sol &amp; murs</td><td>1&nbsp;890,00 €</td></tr>
+<tr><td>Meuble vasque &amp; pose</td><td>860,00 €</td></tr>
+<tr><td>Finitions &amp; joints</td><td>640,00 €</td></tr>
+</table>
+<div class="tot">
+<div><span>Total HT</span><b>5&nbsp;130,00 €</b></div>
+<div><span>TVA 10&nbsp;%</span><span>513,00 €</span></div>
+<div class="ttc"><span>TTC</span><span>5&nbsp;643,00 €</span></div>
+</div>
+</div>
+<div class="badge-marge"><small>Marge nette connue</small>+ 770 € avant de signer</div>
+</div>
+</div>
+</section>
+
+<div class="trust">
+<div class="wrap">
+<ul>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Téléchargement immédiat</li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>Excel, LibreOffice, Sheets</li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg>Tous corps de métier</li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Remboursé 14 jours</li>
+</ul>
+</div>
+</div>
+
+<section aria-labelledby="titre-douleur">
+<div class="wrap">
+<h2 class="titre rev" id="titre-douleur">Chiffrer «&nbsp;au feeling&nbsp;», ça coûte combien&nbsp;?</h2>
+<p class="lead rev">Exemple&nbsp;: une salle de bain vendue 4&nbsp;500&nbsp;€ HT «&nbsp;parce que c'est le prix du coin&nbsp;». Sur le papier, ça a l'air rentable. Voici ce qu'il reste une fois les vrais coûts posés&nbsp;:</p>
+<div class="calc rev" role="img" aria-label="Décomposition : 4500 euros vendus, moins matériaux, main d'œuvre et frais généraux, il reste 137 euros">
+<div class="ligne"><span>Chantier vendu</span><span>4&nbsp;500&nbsp;€</span></div>
+<div class="ligne"><span>Matériaux (avec la casse que personne ne compte)</span><span class="neg">− 1&nbsp;620&nbsp;€</span></div>
+<div class="ligne"><span>Main d'œuvre au coût réel chargé (62&nbsp;h × 28&nbsp;€)</span><span class="neg">− 1&nbsp;736&nbsp;€</span></div>
+<div class="ligne"><span>Frais généraux (camion, décennale, compta, outillage…)</span><span class="neg">− 1&nbsp;007&nbsp;€</span></div>
+<div class="ligne"><span>Ce qu'il vous reste pour 3 semaines de travail</span><span>137&nbsp;€</span></div>
+</div>
+<p class="lead rev"><span class="gros">137&nbsp;€. Soit 2,20&nbsp;€ de l'heure.</span><br>Ce n'est pas un manque de travail, ni un problème de client&nbsp;: c'est un prix construit à l'envers. Et ça se corrige en dix minutes par devis, avec la bonne méthode.</p>
+</div>
 </section>
 
 <div class="hazard" aria-hidden="true"></div>
 
-<section class="pack">
-  <div class="wrap">
-    <h2>Ce qu'il y a dans le pack</h2>
-    <p class="lead">Pas de blabla théorique&nbsp;: une méthode qui tient en une formule, des fichiers qui calculent à votre place, et des modèles prêts à envoyer.</p>
-    <div class="grid">
-      <div class="carte">
-        <div class="num">GUIDE PDF — 13 PAGES</div>
-        <h3>Chiffrer juste, vendre plus cher</h3>
-        <p>La méthode complète&nbsp;: déboursé sec, coefficient de frais généraux, marge calculée dans le bon sens. Avec un exemple de chantier chiffré de A à Z, les 7 erreurs qui tuent votre marge, et la checklist des 10 points avant d'envoyer un devis.</p>
-      </div>
-      <div class="carte">
-        <div class="num">EXCEL — DEVIS &amp; FACTURE</div>
-        <h3>Vos documents en 10 minutes</h3>
-        <p>Remplissez vos coordonnées une fois, elles s'affichent partout. Calculateur de prix de vente intégré, totaux HT/TVA/TTC et acompte automatiques, mentions légales et pénalités de retard pré-rédigées. TVA 5,5&nbsp;/&nbsp;10&nbsp;/&nbsp;20&nbsp;% gérée ligne par ligne.</p>
-      </div>
-      <div class="carte">
-        <div class="num">EXCEL — SUIVI DE CHANTIERS</div>
-        <h3>Votre marge, chantier par chantier</h3>
-        <p>Une ligne par chantier, la marge en € et en % se calcule seule&nbsp;— rouge sous 10&nbsp;%, verte au-dessus de 20&nbsp;%. En cinq minutes par semaine, vous savez quels chantiers vous rapportent et lesquels vous coûtent.</p>
-      </div>
-      <div class="carte">
-        <div class="num">BONUS — IMPAYÉS</div>
-        <h3>3 lettres de relance prêtes à envoyer</h3>
-        <p>Relance cordiale à J+7, relance ferme à J+21, mise en demeure recommandée à J+35. À copier-coller, avec la marche à suivre pour l'injonction de payer si besoin.</p>
-      </div>
-    </div>
-  </div>
+<section class="sombre" id="calcul" aria-labelledby="titre-calcul">
+<div class="wrap">
+<h2 class="titre" id="titre-calcul">Testez sur votre propre chantier</h2>
+<p class="lead">Bougez les curseurs avec les chiffres d'un de vos chantiers. Vous voyez tout de suite le prix qui protège votre marge, et ce que vous perdez si la marge est ajoutée «&nbsp;à l'envers&nbsp;».</p>
+
+<div class="simu">
+<form class="champs" id="simu" onsubmit="return false">
+<div class="champ">
+<label for="mat">Matériaux <output id="o-mat"></output></label>
+<input type="range" id="mat" min="20" max="15020" step="50" value="1620">
+</div>
+<div class="champ">
+<label for="h">Heures de travail <output id="o-h"></output></label>
+<input type="range" id="h" min="2" max="400" step="1" value="62">
+</div>
+<div class="champ">
+<label for="t">Coût horaire chargé <output id="o-t"></output></label>
+<input type="range" id="t" min="15" max="70" step="1" value="28">
+<div class="aide">Salaire + charges, ou votre rémunération visée si vous êtes seul.</div>
+</div>
+<div class="champ">
+<label for="fg">Frais généraux <output id="o-fg"></output></label>
+<input type="range" id="fg" min="5" max="60" step="1" value="30">
+<div class="aide">Camion, assurance décennale, compta, outillage… en % du déboursé sec.</div>
+</div>
+<div class="champ">
+<label for="m">Marge visée <output id="o-m"></output></label>
+<input type="range" id="m" min="3" max="35" step="1" value="15">
+</div>
+</form>
+
+<div class="resultat" aria-live="polite">
+<span class="k">Prix de vente conseillé (HT)</span>
+<div class="prixv" id="r-prix">—</div>
+<div class="ligne"><span>Déboursé sec (matériaux + main d'œuvre)</span><b id="r-ds">—</b></div>
+<div class="ligne"><span>Coût de revient (avec frais généraux)</span><b id="r-cr">—</b></div>
+<div class="ligne"><span>Votre marge nette</span><b id="r-marge" style="color:var(--vert)">—</b></div>
+<div class="alerte">Marge ajoutée «&nbsp;à l'envers&nbsp;» (coût × <span id="r-coef">1,15</span>)&nbsp;: vous vendez <b id="r-envers">—</b>, soit <b id="r-perte">—</b> de moins dans votre poche.</div>
+<a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Avoir la méthode complète — 27&nbsp;€&nbsp;HT</a>
+</div>
+</div>
+<p class="note">Calcul simplifié pour illustration&nbsp;: prix = coût de revient ÷ (1 − marge). Le pack détaille chaque étape, les cas particuliers et les vérifications à faire avant d'envoyer un devis.</p>
+</div>
 </section>
 
-<section class="exemple">
-  <div class="wrap">
-    <h2>Le même chantier, avant / après la méthode</h2>
-    <div class="deux">
-      <div class="avant">
-        <h3>AVANT — prix «&nbsp;du coin&nbsp;»&nbsp;: 4&nbsp;500&nbsp;€</h3>
-        <div class="chiffre">137&nbsp;€</div>
-        <p>de marge réelle sur 3 semaines de travail, découverte à la fin — quand il est trop tard pour corriger quoi que ce soit.</p>
-      </div>
-      <div class="apres">
-        <h3>APRÈS — prix construit&nbsp;: 5&nbsp;190&nbsp;€</h3>
-        <div class="chiffre">770&nbsp;€</div>
-        <p>de marge nette, connue <strong>avant</strong> de signer, justifiable ligne par ligne devant le client. Écart sur l'année (40 chantiers)&nbsp;: plus de 25&nbsp;000&nbsp;€.</p>
-      </div>
-    </div>
-    <p>La différence entre les deux ne se joue pas sur le chantier. Elle se joue sur le papier, avant. C'est exactement ce que le pack automatise.</p>
-  </div>
+<section aria-labelledby="titre-contenu" id="contenu" class="sombre" style="background:var(--noir);padding-top:70px">
+<div class="wrap">
+<h2 class="titre rev" id="titre-contenu">Ce qu'il y a dans le pack</h2>
+<p class="lead rev" style="color:#cfcfc8">Pas de blabla théorique&nbsp;: une méthode qui tient en une formule, des fichiers qui calculent à votre place, et des modèles prêts à envoyer.</p>
+<div class="grid">
+<div class="carte rev" style="background:var(--anthracite)">
+<div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h6"/></svg></div>
+<div class="num">GUIDE PDF — 13 PAGES</div>
+<h3>Chiffrer juste, vendre plus cher</h3>
+<p>Déboursé sec, coefficient de frais généraux, marge calculée dans le bon sens. Un chantier chiffré de A à Z, les 7 erreurs qui tuent votre marge, et la checklist des 10 points avant d'envoyer un devis.</p>
+</div>
+<div class="carte rev" style="background:var(--anthracite)">
+<div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M9 9v12M15 9v12"/></svg></div>
+<div class="num">EXCEL — DEVIS &amp; FACTURE</div>
+<h3>Vos documents en 10 minutes</h3>
+<p>Vos coordonnées saisies une fois, reprises partout. Calculateur de prix intégré, totaux HT/TVA/TTC et acompte automatiques, mentions légales et pénalités de retard pré-rédigées. TVA 5,5&nbsp;/&nbsp;10&nbsp;/&nbsp;20&nbsp;% ligne par ligne.</p>
+</div>
+<div class="carte rev" style="background:var(--anthracite)">
+<div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4"><path d="M3 20h18M6 16l4-5 3 3 5-7"/></svg></div>
+<div class="num">EXCEL — SUIVI DE CHANTIERS</div>
+<h3>Votre marge, chantier par chantier</h3>
+<p>Une ligne par chantier, la marge en € et en % se calcule seule&nbsp;: rouge sous 10&nbsp;%, verte au-dessus de 20&nbsp;%. Cinq minutes par semaine pour savoir quels chantiers vous rapportent.</p>
+</div>
+<div class="carte rev" style="background:var(--anthracite)">
+<div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.4"><path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/></svg></div>
+<div class="num">BONUS — IMPAYÉS</div>
+<h3>3 lettres de relance prêtes</h3>
+<p>Relance cordiale à J+7, ferme à J+21, mise en demeure à J+35. À copier-coller, avec la marche à suivre pour l'injonction de payer si besoin.</p>
+</div>
+</div>
+<div class="centre"><a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Je veux le pack complet <span class="fl" aria-hidden="true">→</span></a></div>
+</div>
 </section>
 
-<section class="prix" id="prix">
-  <div class="wrap">
-    <h2>Un devis mieux chiffré et le pack est remboursé 20 fois</h2>
-    <div class="boite">
-      <div class="tarif">
-        <span class="now">27&nbsp;€ <small style="font-size:1rem">HT</small></span>
-        <span class="old">47&nbsp;€ HT</span>
-        <span class="tag">PRIX DE LANCEMENT</span>
-      </div>
-      <ul>
-        <li>Guide de chiffrage complet (PDF, 13 pages)</li>
-        <li>Modèle Devis + Facture avec calculs automatiques (Excel)</li>
-        <li>Calculateur de prix de vente (déboursé sec → prix conseillé)</li>
-        <li>Tableau de suivi de rentabilité par chantier</li>
-        <li>3 lettres de relance impayés prêtes à l'emploi</li>
-        <li>Compatible Excel, LibreOffice (gratuit) et Google Sheets</li>
-      </ul>
-      <a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Télécharger le pack maintenant</a>
-      <span class="micro">Paiement en une fois. TVA de votre pays ajoutée au paiement (récupérable si vous êtes assujetti — n° de TVA à saisir au checkout). Satisfait ou remboursé 14 jours.</span>
-    </div>
-  </div>
+<section aria-labelledby="titre-exemple">
+<div class="wrap">
+<h2 class="titre rev" id="titre-exemple">Le même chantier, avant / après la méthode</h2>
+<div class="deux">
+<div class="avant rev">
+<h3>AVANT — prix «&nbsp;du coin&nbsp;»&nbsp;: 4&nbsp;500&nbsp;€</h3>
+<div class="chiffre">137&nbsp;€</div>
+<p>de marge réelle sur 3 semaines de travail, découverte à la fin, quand il est trop tard pour corriger quoi que ce soit.</p>
+</div>
+<div class="apres rev">
+<h3>APRÈS — prix construit&nbsp;: 5&nbsp;130&nbsp;€</h3>
+<div class="chiffre">770&nbsp;€</div>
+<p>de marge nette, connue <strong>avant</strong> de signer, justifiable ligne par ligne devant le client.</p>
+</div>
+</div>
+<p class="lead rev">La différence ne se joue pas sur le chantier. Elle se joue sur le papier, avant. C'est exactement ce que le pack automatise.</p>
+</div>
 </section>
 
-<section class="faq">
-  <div class="wrap">
-    <h2>Questions fréquentes</h2>
-    <details>
-      <summary>Je suis auto-entrepreneur, ça marche pour moi&nbsp;?</summary>
-      <p>Oui. La méthode (déboursé sec, frais généraux, marge) est la même quelle que soit la structure. Seule la partie TVA diffère&nbsp;: en franchise de TVA, mettez simplement les taux à 0&nbsp;% dans les paramètres et ajoutez la mention «&nbsp;TVA non applicable, art. 293&nbsp;B du CGI&nbsp;» — c'est expliqué dans le guide.</p>
-    </details>
-    <details>
-      <summary>Je n'ai pas Excel, ça fonctionne quand même&nbsp;?</summary>
-      <p>Oui. Les fichiers fonctionnent avec LibreOffice (gratuit) et s'importent dans Google Sheets. Toutes les formules sont standard.</p>
-    </details>
-    <details>
-      <summary>Quel corps de métier&nbsp;?</summary>
-      <p>Tous les métiers du bâtiment&nbsp;: maçonnerie, plomberie, électricité, carrelage, peinture, menuiserie, couverture… La méthode de chiffrage est universelle, les modèles se personnalisent avec vos postes et vos prix.</p>
-    </details>
-    <details>
-      <summary>Comment je reçois les fichiers&nbsp;?</summary>
-      <p>Paiement sécurisé, puis téléchargement immédiat d'un dossier ZIP contenant le guide PDF et les deux classeurs Excel. Vous recevez aussi un lien par email pour re-télécharger quand vous voulez.</p>
-    </details>
-    <details>
-      <summary>Et si ça ne me convient pas&nbsp;?</summary>
-      <p>Satisfait ou remboursé pendant 14 jours, sans justification. Un email suffit.</p>
-    </details>
-  </div>
+<section style="background:#f0efe8" aria-labelledby="titre-etapes">
+<div class="wrap">
+<h2 class="titre rev" id="titre-etapes">Prêt à servir dès ce soir</h2>
+<div class="etapes">
+<div class="etape rev"><h3>Vous téléchargez</h3><p>Paiement sécurisé, puis un dossier ZIP tout de suite&nbsp;: le guide PDF et les classeurs Excel.</p></div>
+<div class="etape rev"><h3>Vous personnalisez</h3><p>Vos coordonnées, votre coût horaire, vos frais généraux. Une seule fois, c'est réglé.</p></div>
+<div class="etape rev"><h3>Vous chiffrez juste</h3><p>Chaque nouveau devis sort avec un prix calculé, une marge connue et des mentions en règle.</p></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="titre-qui">
+<div class="wrap">
+<h2 class="titre rev" id="titre-qui">C'est pour vous si…</h2>
+<div class="qui">
+<div class="oui rev">
+<h3>Le pack est fait pour vous</h3>
+<ul>
+<li>Vous êtes artisan, auto-entrepreneur ou petite entreprise du bâtiment</li>
+<li>Vous faites vos devis sur Word, à la main ou «&nbsp;de tête&nbsp;»</li>
+<li>Vous travaillez beaucoup mais il ne reste pas grand-chose à la fin du mois</li>
+<li>Vous voulez une méthode simple, pas une formation de 10 heures</li>
+</ul>
+</div>
+<div class="non rev">
+<h3>Il n'est pas pour vous si</h3>
+<ul>
+<li>Vous avez déjà un logiciel de chiffrage et un économiste de la construction</li>
+<li>Vous cherchez un logiciel complet avec base d'articles et synchronisation</li>
+<li>Vous ne voulez pas ouvrir un fichier Excel</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="prix" id="prix" aria-labelledby="titre-prix">
+<div class="wrap">
+<h2 class="titre" id="titre-prix" style="margin:0 auto;max-width:24ch">Un seul devis mieux chiffré, et le pack est remboursé 20 fois</h2>
+<div class="boite">
+<div class="tarif"><span class="now">27&nbsp;€</span><span class="ht">HT · paiement unique</span></div>
+<p class="compare">Moins qu'une heure de main d'œuvre chargée.</p>
+<ul>
+<li>Guide de chiffrage complet (PDF, 13 pages)</li>
+<li>Modèle Devis + Facture avec calculs automatiques (Excel)</li>
+<li>Calculateur de prix de vente (déboursé sec → prix conseillé)</li>
+<li>Tableau de suivi de rentabilité par chantier</li>
+<li>3 lettres de relance impayés prêtes à l'emploi</li>
+<li>Compatible Excel, LibreOffice (gratuit) et Google Sheets</li>
+<li>Fichiers à vous pour toujours</li>
+</ul>
+<a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Télécharger le pack maintenant <span class="fl" aria-hidden="true">→</span></a>
+<span class="micro">Paiement sécurisé via Gumroad. TVA de votre pays ajoutée au paiement (récupérable si vous êtes assujetti : n° de TVA à saisir au paiement).</span>
+<div class="garantie">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F2C230" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+<span><b>Satisfait ou remboursé 14 jours.</b> Si le pack ne vous sert pas, un email suffit, sans justification.</span>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="titre-auteur">
+<div class="wrap">
+<div class="auteur">
+<div class="rond" aria-hidden="true">RK</div>
+<div>
+<h2 class="titre" id="titre-auteur" style="margin-bottom:12px">Qui est derrière le pack&nbsp;?</h2>
+<p>RK Développement, à Castillon-la-Bataille en Gironde. Je conçois des outils de gestion pour les artisans, dont le logiciel de devis <a href="https://riisalthkraa.github.io/AutoCalc-ACOD/">AutoCalc OptiDevis</a>.</p>
+<p>Ce pack, c'est la version simple et accessible&nbsp;: la méthode et les fichiers, sans logiciel à installer. Une question avant d'acheter&nbsp;? Écrivez-moi à <a href="mailto:riisalthkraal@gmail.com">riisalthkraal@gmail.com</a>.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="faq" id="faq" style="background:#f0efe8" aria-labelledby="titre-faq">
+<div class="wrap">
+<h2 class="titre" id="titre-faq">Questions fréquentes</h2>
+<details>
+<summary>Je suis auto-entrepreneur, ça marche pour moi&nbsp;?</summary>
+<p>Oui. La méthode (déboursé sec, frais généraux, marge) est la même quelle que soit la structure. Seule la partie TVA diffère&nbsp;: en franchise de TVA, mettez simplement les taux à 0&nbsp;% et ajoutez la mention «&nbsp;TVA non applicable, art. 293&nbsp;B du CGI&nbsp;». C'est expliqué dans le guide.</p>
+</details>
+<details>
+<summary>Je n'ai pas Excel, ça fonctionne quand même&nbsp;?</summary>
+<p>Oui. Les fichiers fonctionnent avec LibreOffice (gratuit) et s'importent dans Google Sheets. Toutes les formules sont standard.</p>
+</details>
+<details>
+<summary>Quel corps de métier&nbsp;?</summary>
+<p>Tous les métiers du bâtiment&nbsp;: maçonnerie, plomberie, électricité, carrelage, peinture, menuiserie, couverture… La méthode est universelle, les modèles se personnalisent avec vos postes et vos prix.</p>
+</details>
+<details>
+<summary>Je suis nul en Excel, je vais m'en sortir&nbsp;?</summary>
+<p>Oui. Vous remplissez des cases, les calculs se font tout seuls. Pas de formule à écrire, pas de macro.</p>
+</details>
+<details>
+<summary>Comment je reçois les fichiers&nbsp;?</summary>
+<p>Après le paiement sécurisé, vous téléchargez immédiatement un dossier ZIP avec le guide PDF et les classeurs Excel. Vous recevez aussi un lien par email pour les re-télécharger quand vous voulez.</p>
+</details>
+<details>
+<summary>Et si ça ne me convient pas&nbsp;?</summary>
+<p>Satisfait ou remboursé pendant 14 jours, sans justification. Un email suffit.</p>
+</details>
+</div>
+</section>
+
+<section class="final" aria-labelledby="titre-final">
+<div class="wrap">
+<h2 id="titre-final">Votre prochain devis peut déjà être le bon.</h2>
+<p>27&nbsp;€ HT, téléchargement immédiat, remboursé 14 jours si ça ne vous sert pas.</p>
+<a class="cta" href="https://kraalist.gumroad.com/l/fpfblg">Récupérer le pack <span class="fl" aria-hidden="true">→</span></a>
+</div>
 </section>
 
 <div class="hazard" aria-hidden="true"></div>
 
 <footer>
-  <div class="wrap">
-    <p>Pack Devis BTP — Un produit <a href="https://riisalthkraa.github.io/RKDEVELOPPEMENT/" rel="noopener">RK Développement</a> · Contact : <a href="mailto:riisalthkraal@gmail.com">riisalthkraal@gmail.com</a></p>
-    <p>Artisans : découvrez aussi <a href="https://riisalthkraa.github.io/AutoCalc-ACOD/" rel="noopener">AutoCalc OptiDevis</a>, le logiciel de devis et facturation pensé pour le bâtiment.</p>
-    <p>Ce pack est un outil d'aide au chiffrage et à la gestion&nbsp;; il ne constitue pas un conseil juridique ou comptable. Vérifiez les taux et mentions applicables à votre situation auprès de votre expert-comptable.</p>
-  </div>
+<div class="wrap">
+<p>Pack Devis BTP — Un produit <a href="https://riisalthkraa.github.io/RKDEVELOPPEMENT/" rel="noopener">RK Développement</a> · Contact : <a href="mailto:riisalthkraal@gmail.com">riisalthkraal@gmail.com</a></p>
+<p>Artisans : découvrez aussi <a href="https://riisalthkraa.github.io/AutoCalc-ACOD/" rel="noopener">AutoCalc OptiDevis</a>, le logiciel de devis et facturation pensé pour le bâtiment.</p>
+<p>Ce pack est un outil d'aide au chiffrage et à la gestion&nbsp;; il ne constitue pas un conseil juridique ou comptable. Les chiffres de cette page sont des exemples. Vérifiez les taux et mentions applicables à votre situation auprès de votre expert-comptable.</p>
+</div>
 </footer>
 
+<div class="barre" id="barre">
+<div><b>27 € HT</b><small>Téléchargement immédiat</small></div>
+<a href="https://kraalist.gumroad.com/l/fpfblg">Récupérer le pack</a>
+</div>
+
+<script>
+(function(){
+  var f = new Intl.NumberFormat('fr-FR',{maximumFractionDigits:0});
+  function eur(n){ return f.format(Math.round(n)) + ' €'; }
+  function $(id){ return document.getElementById(id); }
+  var ids = ['mat','h','t','fg','m'];
+  function calc(){
+    var mat = +$('mat').value, h = +$('h').value, t = +$('t').value, fg = +$('fg').value/100, m = +$('m').value/100;
+    $('o-mat').textContent = eur(mat);
+    $('o-h').textContent = h + ' h';
+    $('o-t').textContent = t + ' €/h';
+    $('o-fg').textContent = Math.round(fg*100) + ' %';
+    $('o-m').textContent = Math.round(m*100) + ' %';
+    var ds = mat + h*t;
+    var cr = ds*(1+fg);
+    var prix = cr/(1-m);
+    var envers = cr*(1+m);
+    $('r-ds').textContent = eur(ds);
+    $('r-cr').textContent = eur(cr);
+    $('r-prix').textContent = eur(prix);
+    $('r-marge').textContent = eur(prix-cr);
+    $('r-coef').textContent = (1+m).toFixed(2).replace('.',',');
+    $('r-envers').textContent = eur(envers);
+    $('r-perte').textContent = eur(prix-envers);
+  }
+  ids.forEach(function(id){ $(id).addEventListener('input', calc); });
+  calc();
+
+  // Barre d'achat mobile : visible après le haut de page, cachée sur le bloc prix
+  var barre = $('barre'), prix = $('prix');
+  var hautPasse = false, prixVisible = false;
+  function maj(){ barre.classList.toggle('vue', hautPasse && !prixVisible); }
+  if ('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ hautPasse = !e[0].isIntersecting; maj(); }).observe(document.querySelector('.hero'));
+    new IntersectionObserver(function(e){ prixVisible = e[0].isIntersecting; maj(); }).observe(prix);
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('vu'); io.unobserve(e.target); } });
+    },{threshold:.12});
+    document.querySelectorAll('.rev').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rev').forEach(function(el){ el.classList.add('vu'); });
+  }
+})();
+</script>
 </body>
 </html>
